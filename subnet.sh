@@ -1,0 +1,1 @@
+aws ec2 create-subnet --vpc-id vpc-03d50d5897aef2a93 --cidr-block 10.0.1.0/24 --availability-zone ap-south-2a --tag-specifications 'ResourceType=subnet,Tags=[{Key=Name,Value=MySubnet1}]'

@@ -1,0 +1,1 @@
+aws ec2 attach-internet-gateway  --vpc-id vpc-03d50d5897aef2a93 --internet-gateway-id igw-0fea2bfd3b0c15ecf
