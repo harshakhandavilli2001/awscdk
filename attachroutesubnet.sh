@@ -1,0 +1,1 @@
+aws ec2 associate-route-table --subnet-id subnet-0434730f8a11f65d0 --route-table-id rtb-06e6dc7c957f60d34
