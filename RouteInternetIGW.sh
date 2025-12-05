@@ -1,0 +1,1 @@
+aws ec2 create-route --route-table-id rtb-0a0ff33c38adee945 --destination-cidr-block 0.0.0.0/0 --gateway-id igw-06499ad1afae9dac1

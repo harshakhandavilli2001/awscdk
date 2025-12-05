@@ -1,0 +1,1 @@
+aws ec2 create-route-table --vpc-id vpc-0399b4f1cf073cb8c --tag-specifications 'ResourceType=route-table,Tags=[{Key=Name,Value=MyDivRouteTable}]' 
