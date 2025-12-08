@@ -1,0 +1,1 @@
+aws ec2 run-instances --image-id ami-0b4bc1e90f30ca1ec --count 1 --instance-type t3.small --key-name newkeypair --security-groups launch-wizard-1
